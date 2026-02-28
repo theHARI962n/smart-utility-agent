@@ -1,16 +1,16 @@
-# 🧠 Smart Utility Agent
+# Smart Utility Agent
 
 A structured function-calling multi-tool AI agent built using **LangChain + Groq (LLaMA 3.1)** that can:
 
-- 🧮 Perform mathematical calculations
-- 🌤 Fetch real-time weather data
-- 💱 Convert currencies using live exchange rates
+- Perform mathematical calculations
+- Fetch real-time weather data
+- Convert currencies using live exchange rates
 
 This project demonstrates how to build a modern tool-calling AI agent using structured function execution instead of free-form ReAct prompting.
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
 - Python
 - LangChain
@@ -21,7 +21,7 @@ This project demonstrates how to build a modern tool-calling AI agent using stru
 
 ---
 
-## 🏗 Project Structure
+## Project Structure
 ```
 smart-agent/
 │
